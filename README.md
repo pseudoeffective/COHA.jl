@@ -1,4 +1,4 @@
-# `COHA.jl` — Cohomological Hall algebras of type-A quivers
+# `CoHA.jl` — Cohomological Hall algebras of type-A quivers
 
 A single-file Julia add-on to
 [`SchubertPolynomials.jl`](https://github.com/pseudoeffective/SchubertPolynomials.jl)
